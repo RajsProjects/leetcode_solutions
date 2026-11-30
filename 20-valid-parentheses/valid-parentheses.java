@@ -1,21 +1,23 @@
 class Solution {
     public boolean isValid(String s) {
-        Map<Character, Character> map = Map.of(
-            '(', ')',
-            '[', ']',
-            '{', '}'
+        HashMap<Character, Character> map = new HashMap<>(
+            Map.of(
+                '(', ')',
+                '[', ']',
+                '{', '}'
+            )
         );
 
-        Deque<Character> stack = new ArrayDeque<>();
+        ArrayDeque<Character> stack = new ArrayDeque<>();
 
-        for(char ch : s.toCharArray()){
-            if(map.containsKey(ch)){
-                stack.push(map.get(ch));
+        for( char c : s.toCharArray() ) {
+            if( map.containsKey(c) ) {
+                stack.push( map.get(c) );
             }else{
-                if(stack.isEmpty() || stack.pop() != ch){
+                if(stack.isEmpty() || stack.pop() != c){
                     return false;
                 }
-            }
+            }     
         }
         return stack.isEmpty();
     }
