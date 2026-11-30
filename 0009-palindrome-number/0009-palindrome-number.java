@@ -8,9 +8,8 @@ class Solution {
         int original = x;
 
         while(x > 0){
-            int rem = x % 10;
+            num = num * 10 + x % 10;
             x /= 10;
-            num =num * 10 + rem;
         }
 
         return num == original;
