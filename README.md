@@ -134,6 +134,7 @@ I commit at least one solution every day and strive to write clean, efficient, a
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/RajsProjects/leetcode_solutions/tree/master/0009-palindrome-number) |
 | [0070-climbing-stairs](https://github.com/RajsProjects/leetcode_solutions/tree/master/0070-climbing-stairs) |
 | [0836-rectangle-overlap](https://github.com/RajsProjects/leetcode_solutions/tree/master/0836-rectangle-overlap) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/RajsProjects/leetcode_solutions/tree/master/1401-circle-and-rectangle-overlapping) |
