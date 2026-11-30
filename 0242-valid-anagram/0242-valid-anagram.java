@@ -3,7 +3,9 @@ class Solution {
         int n = s.length();
         int m = t.length();
 
-        if(n != m) return false;
+        if(n != m){
+            return false;
+        }
 
         int[] freq = new int[26];
 
@@ -12,8 +14,10 @@ class Solution {
             freq[t.charAt(i) - 'a']--;
         }
 
-        for (int count : freq) {
-            if (count != 0) return false;
+        for(int num : freq){
+            if(num != 0){
+                return false;
+            }
         }
 
         return true;
