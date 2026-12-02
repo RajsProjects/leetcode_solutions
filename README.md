@@ -143,6 +143,7 @@ I commit at least one solution every day and strive to write clean, efficient, a
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/RajsProjects/leetcode_solutions/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1872-stone-game-viii](https://github.com/RajsProjects/leetcode_solutions/tree/master/1872-stone-game-viii) |
 | [2409-count-days-spent-together](https://github.com/RajsProjects/leetcode_solutions/tree/master/2409-count-days-spent-together) |
+| [2829-determine-the-minimum-sum-of-a-k-avoiding-array](https://github.com/RajsProjects/leetcode_solutions/tree/master/2829-determine-the-minimum-sum-of-a-k-avoiding-array) |
 | [3524-find-x-value-of-array-i](https://github.com/RajsProjects/leetcode_solutions/tree/master/3524-find-x-value-of-array-i) |
 | [3525-find-x-value-of-array-ii](https://github.com/RajsProjects/leetcode_solutions/tree/master/3525-find-x-value-of-array-ii) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/RajsProjects/leetcode_solutions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -245,6 +246,7 @@ I commit at least one solution every day and strive to write clean, efficient, a
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/RajsProjects/leetcode_solutions/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/RajsProjects/leetcode_solutions/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/RajsProjects/leetcode_solutions/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
+| [2829-determine-the-minimum-sum-of-a-k-avoiding-array](https://github.com/RajsProjects/leetcode_solutions/tree/master/2829-determine-the-minimum-sum-of-a-k-avoiding-array) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/RajsProjects/leetcode_solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/RajsProjects/leetcode_solutions/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/RajsProjects/leetcode_solutions/tree/master/3723-maximize-sum-of-squares-of-digits) |
