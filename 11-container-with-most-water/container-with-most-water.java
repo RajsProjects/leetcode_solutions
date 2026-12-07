@@ -12,11 +12,9 @@ class Solution {
 
             maxArea = Math.max(maxArea, currentHeight * width);
 
-            if(height[left] > height[right]){
-                right--;
-            }else{
-                left++;
-            }
+            while(left < right && (currentHeight > height[left] || currentHeight == height[left])){ left++; }
+
+            while(left < right && (currentHeight >= height[right] || currentHeight == height[right])){ right--; }
         }
         return maxArea;
     }
