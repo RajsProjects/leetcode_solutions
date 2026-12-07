@@ -1,47 +1,59 @@
-
 class Solution {
     public String minWindow(String s, String t) {
-        int[] need = new int[128];
-        int[] window = new int[128];
+        int m = s.length();
+        int n = t.length();
 
-        for (int i = 0; i < t.length(); i++) {
-            need[t.charAt(i)]++;
+        if(n > m){
+            return "";
         }
 
-        int required = t.length();
+        int[] required = new int[128];
+        int[] window = new int[128];
+
+        int requiredCount = 0;
+
+        for(char c : t.toCharArray()){
+            if(required[c] == 0){
+                requiredCount++;
+            }
+
+            required[c]++;
+        }
+
+        int left = 0;
         int minLen = Integer.MAX_VALUE;
         int start = 0;
-        int left = 0;
+        int formed = 0;
 
-        for (int right = 0; right < s.length(); right++) {
+        for(int right = 0; right < m; right++){
             char c = s.charAt(right);
             window[c]++;
 
-            if (window[c] <= need[c]) {
-                required--;
+            if (required[c] > 0 &&
+                window[c] == required[c]) {
+                formed++;
             }
 
-            while (required == 0) {
-                int currentLen = right - left + 1;
+            while (formed == requiredCount) {
 
-                if (currentLen < minLen) {
-                    minLen = currentLen;
+                if (right - left + 1 < minLen) {
+                    minLen = right - left + 1;
                     start = left;
                 }
 
                 char leftChar = s.charAt(left);
                 window[leftChar]--;
 
-                if (window[leftChar] < need[leftChar]) {
-                    required++;
+                if (required[leftChar] > 0 &&
+                    window[leftChar] < required[leftChar]) {
+                    formed--;
                 }
 
                 left++;
             }
         }
-
         return minLen == Integer.MAX_VALUE
-                ? ""
-                : s.substring(start, start + minLen);
+            ? ""
+            : s.substring(start, start + minLen);
     }
 }
