@@ -1,28 +1,26 @@
 class Solution {
     public List<List<String>> groupAnagrams(String[] strs) {
+        List<List<String>> result = new ArrayList<>();
 
         HashMap<String, List<String>> map = new HashMap<>();
 
-        for (String str : strs) {
+        for(String str : strs){
+            char[] chars = str.toCharArray();
 
-            int[] freq = new int[26];
+            Arrays.sort(chars);
 
-            for (char c : str.toCharArray()) {
-                freq[c - 'a']++;
+            String key = new String(chars);
+            
+            if(!map.containsKey(key)){
+                map.put(key, new ArrayList<>());
             }
 
-            StringBuilder keyBuilder = new StringBuilder();
+            map.get(key).add(str);
+            
+        } 
 
-            for (int count : freq) {
-                keyBuilder.append('#').append(count);
-            }
+        result.addAll(map.values());
 
-            String key = keyBuilder.toString();
-
-            map.computeIfAbsent(key, k -> new ArrayList<>())
-               .add(str);
-        }
-
-        return new ArrayList<>(map.values());
+        return result;
     }
 }
