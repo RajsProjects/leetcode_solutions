@@ -56,6 +56,7 @@ I commit at least one solution every day and strive to write clean, efficient, a
 | [0739-daily-temperatures](https://github.com/RajsProjects/leetcode_solutions/tree/master/0739-daily-temperatures) |
 | [0835-image-overlap](https://github.com/RajsProjects/leetcode_solutions/tree/master/0835-image-overlap) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/RajsProjects/leetcode_solutions/tree/master/0974-subarray-sums-divisible-by-k) |
+| [1043-partition-array-for-maximum-sum](https://github.com/RajsProjects/leetcode_solutions/tree/master/1043-partition-array-for-maximum-sum) |
 | [1046-last-stone-weight](https://github.com/RajsProjects/leetcode_solutions/tree/master/1046-last-stone-weight) |
 | [1124-longest-well-performing-interval](https://github.com/RajsProjects/leetcode_solutions/tree/master/1124-longest-well-performing-interval) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/RajsProjects/leetcode_solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -183,6 +184,7 @@ I commit at least one solution every day and strive to write clean, efficient, a
 | [0198-house-robber](https://github.com/RajsProjects/leetcode_solutions/tree/master/0198-house-robber) |
 | [0678-valid-parenthesis-string](https://github.com/RajsProjects/leetcode_solutions/tree/master/0678-valid-parenthesis-string) |
 | [0940-distinct-subsequences-ii](https://github.com/RajsProjects/leetcode_solutions/tree/master/0940-distinct-subsequences-ii) |
+| [1043-partition-array-for-maximum-sum](https://github.com/RajsProjects/leetcode_solutions/tree/master/1043-partition-array-for-maximum-sum) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/RajsProjects/leetcode_solutions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/RajsProjects/leetcode_solutions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/RajsProjects/leetcode_solutions/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
