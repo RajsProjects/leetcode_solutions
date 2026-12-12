@@ -20,25 +20,29 @@ class Solution {
         }
 
         List<Integer> result = new ArrayList<>();
-        Deque<TreeNode> queue = new ArrayDeque<>();
+
+        Queue<TreeNode> queue = new LinkedList<>();
         queue.offer(root);
 
         while(!queue.isEmpty()){
-            int size = queue.size();
-            TreeNode current = null;
+            int levelSize = queue.size();
 
-            for(int i = 0; i < size; i++){
-                current = queue.poll();
+            for(int i = 0; i < levelSize; i++){
+                TreeNode current = queue.poll();
 
                 if(current.left != null){
                     queue.offer(current.left);
                 }
+
                 if(current.right != null){
                     queue.offer(current.right);
                 }
+                if (i == levelSize - 1) {
+                    result.add(current.val);
+                }
             }
-            result.add(current.val);
         }
+
         return result;
     }
 }
